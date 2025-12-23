@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragistretion Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<script>
+        function showAlert(event) {
+            event.preventDefault(); 
+            alert("Form successfully submitted!");
+        }
+</script>
+<body>
+      <div class="form-container">
+    <h1>registration form</h1>
+    
+        <form onsubmit="showAlert(event); onsubmit();">
+                <label>FULL NAME</label>
+                <input type="name" id="name"placeholder='Enter your full name' required><br>
+                 <label>GMAIL</label> 
+                    <input type="email"id='email' placeholder="XYZ@gmail.com" required><br>
+                
+                <div class="password-box">
+                        <label>Enter password</label>
+             <input type="password" id="password" placeholder="Enter password ...."/>
+            <span class="toggle" onclick="togglePassword()"></span>
+            </div>
+            <div class="password-box">
+                        <label>Comfarm password</label>
+             <input type="password" id="password" placeholder="Enter password ...."/>
+            <span class="toggle" onclick="togglePassword()"></span>
+            </div>
+            <label>Enter Birthdate</label>
+            <input type="date" name="birthdate" id="birthdate" placeholder="Enter birthdate"/><br>
+            <label>Address</label>
+            <input type="address" name="Address" id="Address" placeholder="Enter Address" required /><br>
+            <label>Phone Number</label>
+            <select>
+                <option value="+91">+91 (Indian) </option>
+                 <option value="+91">+113 (Amerika) </option>
+                  <option value="+91">+99 (Dubai) </option>
+                   <option value="+91">+100 (chaina) </option>
+            </select>
+            <input type="tel" id="NUmber" placeholder="Enter Number"/><br>
+            <label>City</label>
+            <input type="text" id="text" placeholder="Enter City"/><br>
+          <label>Gender :</label>
+       <label>
+           <input type="radio" name="gender" id="male" value="Male" required>
+          Male
+       </label>
+         <label>
+       <input type="radio" name="gender" id="female" value="Female">
+      Female
+      </label>
+            <center>
+          <button tpye="btn" name="Button" id="Btn" onclick="">SUMBIT</button>
+          </center>
+        </form>
+       
+  </div>
+  <center>
+  
+          <td>
+            <table class="list" id="person">
+              <thead>
+                <tr>
+                  <th>Full Name</th>
+                  <th>Gmail</th>
+                  <th>Enter password</th>
+                  <th>Comfarm password</th>
+                  <th>Enter Birthdate</th>
+                  <th>Address</th>
+                  <th>Phone Number</th>
+                  <th>City</th>
+                  <th>Gendar</th>
+                </tr>
+              </thead>
+              <tbody style="background-color: rgb(225, 239, 251);">
+
+              </tbody>
+            </table>
+          </td>
+      
+        
+        </center>
+        <script src="form.js"></script>
+</body>
+</html>
